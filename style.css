@@ -1,0 +1,141 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+#game-container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+h1 {
+    margin-top: 0;
+    color: #1c1c1e;
+}
+
+#instructions {
+    font-size: 1.2em;
+    color: #888;
+    min-height: 25px; /* Adjusted height */
+}
+
+#rule-display {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #007aff;
+    padding: 10px;
+    border: 2px solid #007aff;
+    border-radius: 8px;
+    margin: 15px 0;
+    min-height: 40px;
+    line-height: 40px;
+    transition: all 0.3s ease;
+}
+
+@keyframes rule-change-flash {
+    0% { transform: scale(1); background-color: #ffcc00; border-color: #ffcc00; }
+    50% { transform: scale(1.1); background-color: #ffcc00; border-color: #ffcc00; }
+    100% { transform: scale(1); background-color: transparent; }
+}
+
+.rule-flash {
+    animation: rule-change-flash 0.6s ease-out;
+}
+
+
+#challenge-display {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.key-instruction {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.key-instruction span {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.key-display {
+    font-size: 4em;
+    font-weight: bold;
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+#target-key {
+    color: #007aff;
+    background-color: #f0f8ff;
+}
+
+#real-key {
+    color: #ff3b30;
+    background-color: #fff0f0;
+}
+
+#timer-container {
+    width: 100%;
+    height: 10px;
+    background-color: #e9e9e9;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+#timer-bar {
+    width: 100%;
+    height: 100%;
+    background-color: #34c759; /* Green */
+    border-radius: 5px;
+    transition: width 0.1s linear, background-color 0.5s ease;
+}
+
+#score-display {
+    font-size: 1.5em;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+button {
+    font-size: 1.2em;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007aff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#restart-button {
+    background-color: #ff9500;
+}
+
+#restart-button:hover {
+    background-color: #c67600;
+}
+
+.hidden {
+    display: none !important;
+}
